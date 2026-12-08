@@ -1340,7 +1340,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-06 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00160_reel_ig_3.mp4",
@@ -1348,7 +1349,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-07 12:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00161_reel_ig_1.mp4",
@@ -1356,14 +1357,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-07 19:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00162_reel_ig_2.mp4",
     "caption": "El sesgo del optimismo: por qué crees que a ti no te va a pasar\n\nLa mayoría de la gente cree que tiene menos probabilidades que el\npromedio de sufrir un accidente, una enfermedad grave, un divorcio o\nquedarse sin trabajo. Estadísticamente, no todos pueden tener razón.\n\nEn este video hablamos sobre:\nEl sesgo del optimismo y por qué persiste incluso con datos claros.\nSu posible función evolutiva.\nLo que muestran los estudios con resonancia magnética.\nEl límite real: cuando el optimismo te lleva a bajar la guardia.\n\n¿Te identificas con este sesgo? Contámelo en los comentarios.\n\nFuentes:\n- Weinstein, N. D. (1980). *Unrealistic optimism about future life\n  events*. Journal of Personality and Social Psychology.\n- Sharot, T. (2011). *The optimism bias*. Current Biology.\n\n#SesgoDelOptimismo #Psicologia #Curiosidades #Cerebro #SesgosCognitivos",
     "media_type": "REELS",
     "fecha": "2026-12-08 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00163_reel_ig_3.mp4",
