@@ -1403,7 +1403,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-10 12:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00167_reel_ig_1.mp4",
@@ -1411,7 +1412,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-10 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00168_reel_ig_2.mp4",
@@ -1419,7 +1421,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-11 12:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00169_reel_ig_3.mp4",
@@ -1427,7 +1429,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-11 19:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00170_reel_ig_1.mp4",
@@ -1435,7 +1437,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-12 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00171_reel_ig_2.mp4",
@@ -1443,7 +1445,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-12 19:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00172_reel_ig_3.mp4",
