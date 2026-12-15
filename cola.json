@@ -1439,7 +1439,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-12 12:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00171_reel_ig_2.mp4",
@@ -1447,7 +1448,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-12 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00172_reel_ig_3.mp4",
@@ -1455,7 +1457,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-13 12:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00173_reel_ig_1.mp4",
@@ -1463,7 +1465,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-13 19:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00174_reel_ig_2.mp4",
@@ -1471,21 +1473,23 @@
     "media_type": "REELS",
     "fecha": "2026-12-14 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00175_reel_ig_3.mp4",
     "caption": "Por qué olvidas tus sueños apenas te despiertas\n\nTe despiertas en medio de un sueño súper vívido, con detalles increíbles,\nconvencido de que lo vas a recordar perfecto. Un minuto después, ya se te\nolvidó casi todo. ¿Por qué los sueños se escapan tan rápido?\n\nEn este video hablamos sobre:\nPor qué el sueño REM dificulta la consolidación de memorias.\nEl rol del hipocampo y la química cerebral durante el sueño.\nPor qué despertarte en medio de un sueño ayuda a recordarlo.\nUna posible razón evolutiva para este olvido rápido.\n\n¿Eres de los que recuerda los sueños o los olvida enseguida? Contámelo en\nlos comentarios.\n\nFuentes:\n- Nielsen, T. A. (2017). *Microdream neurophenomenology*.\n- Wamsley, E. J. (2014). *Dreaming and offline memory consolidation*.\n\n#PorQueOlvidasLosSuenos #Psicologia #Curiosidades #Cerebro #SuenoREM",
     "media_type": "REELS",
     "fecha": "2026-12-14 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00176_reel_ig_1.mp4",
     "caption": "El efecto de contraste: por qué un precio parece barato o caro\n\nUn pantalón de ochenta dólares te parece caro en una tienda de ropa\neconómica. El mismo pantalón, en una tienda de lujo donde todo cuesta el\ntriple, de repente te parece una ganga. El precio no cambió: cambió lo\nque viste justo antes.\n\nEn este video hablamos sobre:\nEl efecto de contraste y el experimento clásico del agua.\nPor qué los vendedores muestran primero la opción más cara.\nCómo afecta hasta cómo evaluamos la atractividad de otra persona.\nCómo se usa este efecto en negociaciones.\n\n¿Te pasó esto de comprar algo por contraste? Contámelo en los comentarios.\n\nFuentes:\n- Helson, H. (1964). *Adaptation-level theory*.\n- Kahneman, D., & Miller, D. T. (1986). *Norm theory: Comparing reality\n  to its alternatives*.\n\n#EfectoDeContraste #Psicologia #Curiosidades #Cerebro #Marketing",
     "media_type": "REELS",
     "fecha": "2026-12-15 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00177_reel_ig_2.mp4",
