@@ -1520,7 +1520,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-16 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00180_reel_ig_2.mp4",
@@ -1528,14 +1529,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-17 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00181_reel_ig_3.mp4",
     "caption": "El efecto Von Restorff: por qué recuerdas lo que se destaca\n\nDe una lista larga de compras, lo más probable es que recuerdes el único\nartículo escrito con otro color, o la palabra rara en medio de una fila\nde palabras comunes. No es casualidad: tu cerebro tiene una preferencia\nclara por lo que se distingue.\n\nEn este video hablamos sobre:\nEl efecto Von Restorff y el experimento original de los años 30.\nPor qué tu atención está optimizada para detectar novedad.\nCómo lo usa la publicidad y el diseño de empaques a propósito.\nEl límite del efecto: por qué resaltar demasiado no funciona.\n\n¿Te acuerdas de algo así, que se destacó del resto? Contámelo en los\ncomentarios.\n\nFuentes:\n- von Restorff, H. (1933). *Über die Wirkung von Bereichsbildungen im\n  Spurenfeld*.\n- Hunt, R. R. (1995). *The subtlety of distinctiveness: What von Restorff\n  really did*.\n\n#EfectoVonRestorff #Psicologia #Curiosidades #Cerebro #Memoria",
     "media_type": "REELS",
     "fecha": "2026-12-17 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00182_reel_ig_1.mp4",
