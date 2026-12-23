@@ -1619,7 +1619,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-22 12:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00191_reel_ig_1.mp4",
@@ -1627,14 +1628,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-22 19:00",
     "publicado": false,
-    "intentos": 3
+    "intentos": 4
   },
   {
     "archivo": "media/00192_reel_ig_2.mp4",
     "caption": "El sesgo del statu quo: por qué preferimos que nada cambie\n\nSigues pagando la misma suscripción de streaming, el mismo plan de\ncelular, aunque sepas que hay opciones más baratas o mejores\ndisponibles. No es que no sepas que existen: es que cambiar, aunque\nconvenga, se siente incómodo.\n\nEn este video hablamos sobre:\nEl sesgo del statu quo y el estudio con planes de seguro médico.\nPor qué la aversión a la pérdida explica gran parte del fenómeno.\nEl poder de las opciones predeterminadas.\nCuándo este sesgo puede ser una estrategia razonable, no solo pereza.\n\n¿Tienes alguna suscripción o plan que sigues pagando solo por costumbre?\nContámelo en los comentarios.\n\nFuentes:\n- Samuelson, W., & Zeckhauser, R. (1988). *Status quo bias in decision\n  making*. Journal of Risk and Uncertainty.\n- Johnson, E. J., & Goldstein, D. (2003). *Do defaults save lives?*.\n  Science.\n\n#SesgoDelStatuQuo #Psicologia #Curiosidades #Cerebro #SesgosCognitivos",
     "media_type": "REELS",
     "fecha": "2026-12-23 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00193_reel_ig_3.mp4",
