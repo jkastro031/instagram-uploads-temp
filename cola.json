@@ -1664,7 +1664,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-24 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00196_reel_ig_3.mp4",
@@ -1672,14 +1673,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-25 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00197_reel_ig_1.mp4",
     "caption": "La regla del pico y el final: por qué el cierre pesa más en tu memoria\n\nUn viaje con vuelos retrasados, hoteles horribles y lluvia todo el\ntiempo, pero que termina con un último día espectacular, suele quedar en\ntu memoria como un buen viaje. La mayoría de los días malos casi no pesan\nen el recuerdo final.\n\nEn este video hablamos sobre:\nLa regla del pico y el final, y el experimento de la mano fría.\nCómo se replicó este hallazgo con procedimientos médicos reales.\nPor qué tu memoria construye un resumen en vez de guardar todo.\nCómo lo usan hoteles y empresas de servicio a propósito.\n\n¿Te pasó con algún viaje o experiencia? Contámelo en los comentarios.\n\nFuentes:\n- Kahneman, D., et al. (1993). *When more pain is preferred to less: Adding\n  a better end*. Psychological Science.\n- Redelmeier, D. A., & Kahneman, D. (1996). *Patients' memories of painful\n  medical treatments*.\n\n#ReglaDelPicoYElFinal #Psicologia #Curiosidades #Cerebro #Memoria",
     "media_type": "REELS",
     "fecha": "2026-12-25 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00198_reel_ig_2.mp4",
