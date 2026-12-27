@@ -1700,14 +1700,16 @@
     "media_type": "REELS",
     "fecha": "2026-12-26 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00200_reel_ig_1.mp4",
     "caption": "La falacia del jugador: por qué crees que \"toca\" un resultado\n\nTiras una moneda y sale cara cinco veces seguidas. Casi todo el mundo\nsiente, en ese momento, que la próxima tiene que salir cruz, como si la\nmoneda le debiera algo al equilibrio. La probabilidad real de la sexta\ntirada sigue siendo exactamente cincuenta y cincuenta.\n\nEn este video hablamos sobre:\nLa falacia del jugador y el caso histórico de la ruleta.\nPor qué el azar no tiene memoria, aunque se sienta así.\nLa falacia contraria: la mano caliente.\nCómo este error afecta decisiones de inversión reales.\n\n¿Te pasó esto alguna vez apostando o jugando algo? Contámelo en los\ncomentarios.\n\nFuentes:\n- Tversky, A., & Kahneman, D. (1971). *Belief in the law of small\n  numbers*.\n- Gilovich, T., Vallone, R., & Tversky, A. (1985). *The hot hand in\n  basketball*.\n\n#FalaciaDelJugador #Psicologia #Curiosidades #Cerebro #Probabilidad",
     "media_type": "REELS",
     "fecha": "2026-12-27 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00201_reel_ig_2.mp4",
