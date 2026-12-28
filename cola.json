@@ -1709,7 +1709,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-27 12:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00201_reel_ig_2.mp4",
@@ -1717,21 +1718,23 @@
     "media_type": "REELS",
     "fecha": "2026-12-27 19:00",
     "publicado": false,
-    "intentos": 3
+    "intentos": 4
   },
   {
     "archivo": "media/00202_reel_ig_3.mp4",
     "caption": "La falacia del jugador: por qué crees que \"toca\" un resultado\n\nTiras una moneda y sale cara cinco veces seguidas. Casi todo el mundo\nsiente, en ese momento, que la próxima tiene que salir cruz, como si la\nmoneda le debiera algo al equilibrio. La probabilidad real de la sexta\ntirada sigue siendo exactamente cincuenta y cincuenta.\n\nEn este video hablamos sobre:\nLa falacia del jugador y el caso histórico de la ruleta.\nPor qué el azar no tiene memoria, aunque se sienta así.\nLa falacia contraria: la mano caliente.\nCómo este error afecta decisiones de inversión reales.\n\n¿Te pasó esto alguna vez apostando o jugando algo? Contámelo en los\ncomentarios.\n\nFuentes:\n- Tversky, A., & Kahneman, D. (1971). *Belief in the law of small\n  numbers*.\n- Gilovich, T., Vallone, R., & Tversky, A. (1985). *The hot hand in\n  basketball*.\n\n#FalaciaDelJugador #Psicologia #Curiosidades #Cerebro #Probabilidad",
     "media_type": "REELS",
     "fecha": "2026-12-28 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00203_reel_ig_1.mp4",
     "caption": "Por qué los ojos de un retrato parecen seguirte\n\nCaminas por un museo y pasas frente a un retrato clásico. No importa\ndesde qué ángulo lo mires, sientes que los ojos del cuadro te siguen.\nTe mueves a la izquierda, a la derecha, y esa mirada parece acompañarte\ntodo el tiempo.\n\nEn este video hablamos sobre:\nLa explicación geométrica detrás del efecto de la mirada que sigue.\nPor qué no pasa con esculturas o bustos tridimensionales.\nEl sistema cerebral especializado en detectar hacia dónde miran los demás.\nCómo los retratistas clásicos usaron esto a propósito.\n\n¿Lo habías notado antes? Contámelo en los comentarios.\n\nFuentes:\n- Todorović, D. (2006). *Geometrical basis of perception of gaze\n  direction*. Vision Research.\n- Emery, N. J. (2000). *The eyes have it: the neuroethology, function and\n  evolution of social gaze*.\n\n#RetratoQueTeSigue #Curiosidades #Cerebro #Percepcion #Arte",
     "media_type": "REELS",
     "fecha": "2026-12-28 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00204_reel_ig_2.mp4",
