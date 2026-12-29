@@ -1727,7 +1727,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-28 12:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00203_reel_ig_1.mp4",
@@ -1735,7 +1736,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-28 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00204_reel_ig_2.mp4",
@@ -1743,14 +1745,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-29 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00205_reel_ig_3.mp4",
     "caption": "Por qué los ojos de un retrato parecen seguirte\n\nCaminas por un museo y pasas frente a un retrato clásico. No importa\ndesde qué ángulo lo mires, sientes que los ojos del cuadro te siguen.\nTe mueves a la izquierda, a la derecha, y esa mirada parece acompañarte\ntodo el tiempo.\n\nEn este video hablamos sobre:\nLa explicación geométrica detrás del efecto de la mirada que sigue.\nPor qué no pasa con esculturas o bustos tridimensionales.\nEl sistema cerebral especializado en detectar hacia dónde miran los demás.\nCómo los retratistas clásicos usaron esto a propósito.\n\n¿Lo habías notado antes? Contámelo en los comentarios.\n\nFuentes:\n- Todorović, D. (2006). *Geometrical basis of perception of gaze\n  direction*. Vision Research.\n- Emery, N. J. (2000). *The eyes have it: the neuroethology, function and\n  evolution of social gaze*.\n\n#RetratoQueTeSigue #Curiosidades #Cerebro #Percepcion #Arte",
     "media_type": "REELS",
     "fecha": "2026-12-29 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00206_reel_ig_1.mp4",
