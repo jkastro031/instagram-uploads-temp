@@ -1745,7 +1745,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-29 12:00",
     "publicado": false,
-    "intentos": 3
+    "intentos": 4
   },
   {
     "archivo": "media/00205_reel_ig_3.mp4",
@@ -1753,14 +1753,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-29 19:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00206_reel_ig_1.mp4",
     "caption": "El efecto McGurk: cómo lo que ves cambia lo que escuchas\n\nMiras un video donde la boca de una persona forma claramente el sonido\n\"fa\", pero el audio real que suena es \"ba\". Tu cerebro, sin que puedas\nevitarlo, escucha un tercer sonido que no es ninguno de los dos: escucha\n\"va\". Y esto pasa con casi todo el mundo.\n\nEn este video hablamos sobre:\nEl efecto McGurk y cómo se descubrió por accidente.\nPor qué cerrar los ojos hace que escuches el sonido real.\nCómo varía la intensidad del efecto según el idioma nativo.\nPor qué es tan difícil ignorarlo, aunque sepas que existe.\n\n¿Habías escuchado del efecto McGurk? Contámelo en los comentarios.\n\nFuentes:\n- McGurk, H., & MacDonald, J. (1976). *Hearing lips and seeing voices*.\n  Nature.\n- Tiippana, K. (2014). *What is the McGurk effect?*.\n\n#EfectoMcGurk #Psicologia #Curiosidades #Cerebro #Percepcion",
     "media_type": "REELS",
     "fecha": "2026-12-30 12:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00207_reel_ig_2.mp4",
