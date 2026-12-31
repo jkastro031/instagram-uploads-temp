@@ -1772,7 +1772,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-30 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00208_reel_ig_3.mp4",
@@ -1780,14 +1781,15 @@
     "media_type": "REELS",
     "fecha": "2026-12-31 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00209_reel_ig_1.mp4",
     "caption": "La paradoja de Abilene: cuando nadie quería el plan que todos aceptaron\n\nUna familia entera termina yendo a un viaje largo, incómodo y caluroso, y\nal volver descubren que, en realidad, ninguno de ellos quería ir. Cada\nuno pensó que los demás sí querían, y nadie se animó a decir que no.\n\nEn este video hablamos sobre:\nLa paradoja de Abilene y la anécdota real que le da nombre.\nPor qué el miedo al conflicto genera un consenso falso.\nLa diferencia con el pensamiento grupal.\nCómo evitar caer en esta trampa en el trabajo o en familia.\n\n¿Te pasó algo así alguna vez? Contámelo en los comentarios.\n\nFuentes:\n- Harvey, J. B. (1974). *The Abilene Paradox: The management of\n  agreement*. Organizational Dynamics.\n\n#ParadojaDeAbilene #Psicologia #Curiosidades #Cerebro #PsicologiaSocial",
     "media_type": "REELS",
     "fecha": "2026-12-31 19:00",
-    "publicado": false
+    "publicado": false,
+    "intentos": 1
   },
   {
     "archivo": "media/00210_reel_ig_2.mp4",
