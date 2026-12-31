@@ -1754,7 +1754,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-29 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00206_reel_ig_1.mp4",
@@ -1762,7 +1763,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-30 12:00",
     "publicado": false,
-    "intentos": 2
+    "intentos": 3
   },
   {
     "archivo": "media/00207_reel_ig_2.mp4",
@@ -1770,7 +1771,7 @@
     "media_type": "REELS",
     "fecha": "2026-12-30 19:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00208_reel_ig_3.mp4",
