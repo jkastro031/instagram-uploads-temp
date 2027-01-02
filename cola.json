@@ -1790,7 +1790,8 @@
     "media_type": "REELS",
     "fecha": "2026-12-31 19:00",
     "publicado": false,
-    "intentos": 4
+    "intentos": 5,
+    "error": true
   },
   {
     "archivo": "media/00210_reel_ig_2.mp4",
@@ -1798,7 +1799,7 @@
     "media_type": "REELS",
     "fecha": "2027-01-01 12:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00211_reel_ig_3.mp4",
@@ -1806,7 +1807,7 @@
     "media_type": "REELS",
     "fecha": "2027-01-01 19:00",
     "publicado": false,
-    "intentos": 1
+    "intentos": 2
   },
   {
     "archivo": "media/00212_reel_ig_1.mp4",
